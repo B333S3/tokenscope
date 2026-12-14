@@ -1,0 +1,117 @@
+{
+  "data": {
+    "input": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "identity": {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "symbol": null,
+      "name": null,
+      "coingeckoId": null,
+      "resolvedVia": "mint address input"
+    },
+    "market": {
+      "error": "fetch failed",
+      "source": {
+        "url": "http://127.0.0.1:1/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "at": "2026-12-08T17:44:10.327Z"
+      }
+    },
+    "info": {
+      "error": "fetch failed",
+      "source": {
+        "url": "http://127.0.0.1:1/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "at": "2026-12-08T17:44:10.327Z"
+      }
+    },
+    "pools": [],
+    "poolsSource": {
+      "url": "http://127.0.0.1:1/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+      "at": "2026-12-08T17:44:10.327Z"
+    },
+    "poolsError": "fetch failed",
+    "holders": {
+      "error": "fetch failed",
+      "source": {
+        "url": "http://127.0.0.1:1/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders",
+        "at": "2026-12-08T17:44:10.327Z"
+      }
+    },
+    "security": {
+      "error": "fetch failed",
+      "source": {
+        "url": "http://127.0.0.1:1/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "at": "2026-12-08T17:44:10.327Z"
+      }
+    },
+    "newPoolSignals": [],
+    "newPoolsSource": {
+      "url": "http://127.0.0.1:1/api/v3/onchain/networks/solana/new_pools",
+      "at": "2026-12-08T17:44:10.327Z"
+    },
+    "newPoolsError": "fetch failed",
+    "fetchedAt": "2026-12-08T17:44:10.325Z",
+    "entitlement": {
+      "error": "fetch failed"
+    }
+  },
+  "analysis": {
+    "checks": [
+      {
+        "name": "liquidity",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "No pools returned (fetch failed).",
+            "src": {
+              "url": "http://127.0.0.1:1/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+              "at": "2026-12-08T17:44:10.327Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "holder_concentration",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "Top-holder data unavailable (fetch failed).",
+            "src": {
+              "url": "http://127.0.0.1:1/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders",
+              "at": "2026-12-08T17:44:10.327Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "new_pool_anomalies",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "No pool data to assess pool age / churn.",
+            "src": {
+              "url": "http://127.0.0.1:1/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+              "at": "2026-12-08T17:44:10.327Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "security_flags",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "Security info unavailable (fetch failed).",
+            "src": {
+              "url": "http://127.0.0.1:1/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+              "at": "2026-12-08T17:44:10.327Z"
+            }
+          }
+        ]
+      }
+    ],
+    "overall": "unknown"
+  },
+  "narrative": {
+    "text": "TokenScope rates this token (?) **UNKNOWN — insufficient data** based on live CoinGecko on-chain data.\n\nOn liquidity (UNKNOWN): No pools returned (fetch failed).\n\nOn holder concentration (UNKNOWN): Top-holder data unavailable (fetch failed).\n\nOn new pool anomalies (UNKNOWN): No pool data to assess pool age / churn.\n\nOn security flags (UNKNOWN): Security info unavailable (fetch failed).\n\nBottom line: too much data was unavailable to reach a verdict. An UNKNOWN rating is itself a risk signal for a long-tail token — do not treat missing data as a pass.",
+    "engine": "template"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "data": {
+    "input": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "identity": {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "symbol": null,
+      "name": null,
+      "coingeckoId": null,
+      "resolvedVia": "mint address input"
+    },
+    "market": {
+      "error": "401 CoinGecko 401 on /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "at": "2026-12-08T17:44:07.233Z"
+      }
+    },
+    "info": {
+      "error": "401 CoinGecko 401 on /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "at": "2026-12-08T17:44:07.000Z"
+      }
+    },
+    "pools": [],
+    "poolsSource": {
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+      "at": "2026-12-08T17:44:07.077Z"
+    },
+    "poolsError": "401 CoinGecko 401 on /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}",
+    "holders": {
+      "error": "401 CoinGecko 401 on /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders",
+        "at": "2026-12-08T17:44:07.155Z"
+      }
+    },
+    "security": {
+      "error": "401 CoinGecko 401 on /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "at": "2026-12-08T17:44:07.000Z"
+      }
+    },
+    "newPoolSignals": [],
+    "newPoolsSource": {
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/new_pools",
+      "at": "2026-12-08T17:44:06.940Z"
+    },
+    "newPoolsError": "401 CoinGecko 401 on /onchain/networks/solana/new_pools: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}",
+    "fetchedAt": "2026-12-08T17:44:04.308Z",
+    "entitlement": {
+      "error": "CoinGecko 401 on /key: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}"
+    }
+  },
+  "analysis": {
+    "checks": [
+      {
+        "name": "liquidity",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "No pools returned (401 CoinGecko 401 on /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+              "at": "2026-12-08T17:44:07.077Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "holder_concentration",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "Top-holder data unavailable (401 CoinGecko 401 on /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders",
+              "at": "2026-12-08T17:44:07.155Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "new_pool_anomalies",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "No pool data to assess pool age / churn.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+              "at": "2026-12-08T17:44:07.077Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "security_flags",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "Security info unavailable (401 CoinGecko 401 on /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+              "at": "2026-12-08T17:44:07.000Z"
+            }
+          }
+        ]
+      }
+    ],
+    "overall": "unknown"
+  },
+  "narrative": {
+    "text": "TokenScope rates this token (?) **UNKNOWN — insufficient data** based on live CoinGecko on-chain data.\n\nOn liquidity (UNKNOWN): No pools returned (401 CoinGecko 401 on /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}).\n\nOn holder concentration (UNKNOWN): Top-holder data unavailable (401 CoinGecko 401 on /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}).\n\nOn new pool anomalies (UNKNOWN): No pool data to assess pool age / churn.\n\nOn security flags (UNKNOWN): Security info unavailable (401 CoinGecko 401 on /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info: {\"status\":{\"error_code\":10002,\"error_message\":\"API Key Missing\"}}).\n\nBottom line: too much data was unavailable to reach a verdict. An UNKNOWN rating is itself a risk signal for a long-tail token — do not treat missing data as a pass.",
+    "engine": "template"
+  }
+}

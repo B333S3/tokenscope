@@ -1,0 +1,2 @@
+{"page":5,"pool":"ETCHY / SOL","mint":"S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa","reserveUsd":75421.8942,"volume24hUsd":"173678.449761727","createdAt":"2026-12-08T17:40:32Z"}
+done

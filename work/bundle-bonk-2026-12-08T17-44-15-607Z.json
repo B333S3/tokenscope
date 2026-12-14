@@ -1,0 +1,541 @@
+{
+  "data": {
+    "input": "BONK",
+    "identity": {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "symbol": "Bonk",
+      "name": "Bonk",
+      "coingeckoId": "bonk",
+      "resolvedVia": "ticker → coin id bonk → platforms.solana"
+    },
+    "market": {
+      "priceUsd": 0.000001915979245,
+      "marketCapUsd": 168595179.99532,
+      "fdvUsd": 168595179.992786,
+      "volume24hUsd": 556772.589184948,
+      "totalReserveRaw": "1302127.86704121042053545719038347468185675620864833264064222158768546667951603591566088398640539766736102256677688529329245849396059648534626828",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "at": "2026-12-08T17:44:18.935Z"
+      }
+    },
+    "info": {
+      "gtScore": 56.64603896103896,
+      "gtScoreDetails": {
+        "pool": 62.857,
+        "transaction": 80,
+        "creation": 100,
+        "info": 100,
+        "holders": 68.75
+      },
+      "gtVerified": true,
+      "holderCount": 1015258,
+      "distribution": {
+        "top_10": "41.0408",
+        "11_20": "9.9662",
+        "21_40": "11.229",
+        "rest": "37.764"
+      },
+      "holdersUpdatedAt": "2026-12-08T17:33:47Z",
+      "developerHoldingPct": 0,
+      "websites": [
+        "https://www.bonkcoin.com"
+      ],
+      "twitterHandle": "bonk_inu",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "at": "2026-12-08T17:44:19.476Z"
+      }
+    },
+    "pools": [
+      {
+        "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+        "name": "Bonk / SOL",
+        "dex": "orca",
+        "reserveUsd": 185847.3901,
+        "volume24hUsd": 244567.591527317,
+        "createdAt": "2026-05-01T00:00:04Z",
+        "priceChangeH24": -0.31
+      },
+      {
+        "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+        "name": "Bonk / USDC",
+        "dex": "meteora",
+        "reserveUsd": 189153.1911,
+        "volume24hUsd": 227688.568269617,
+        "createdAt": "2026-05-01T01:08:20Z",
+        "priceChangeH24": -1.16
+      },
+      {
+        "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+        "name": "Bonk / USDC",
+        "dex": "zerofi",
+        "reserveUsd": 61323.5343,
+        "volume24hUsd": 23869.4466543846,
+        "createdAt": "2026-06-16T19:28:58Z",
+        "priceChangeH24": 0.47
+      },
+      {
+        "address": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+        "name": "Bonk / SOL",
+        "dex": "orca",
+        "reserveUsd": 47864.3703,
+        "volume24hUsd": 6879.2030260573,
+        "createdAt": "2023-07-05T14:33:04Z",
+        "priceChangeH24": -1.42
+      },
+      {
+        "address": "AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe",
+        "name": "Bonk / SOL",
+        "dex": "meteora",
+        "reserveUsd": 30919.2105,
+        "volume24hUsd": 7528.3363700001,
+        "createdAt": "2024-03-19T03:11:43Z",
+        "priceChangeH24": -1.31
+      },
+      {
+        "address": "GtKKKs3yaPdHbQd2aZS4SfWhy8zQ988BJGnKNndLxYsN",
+        "name": "Bonk / SOL 0.25%",
+        "dex": "raydium-clmm",
+        "reserveUsd": 19185.4663,
+        "volume24hUsd": 1791.5862257731,
+        "createdAt": "2024-02-08T02:04:35Z",
+        "priceChangeH24": -1.03
+      },
+      {
+        "address": "BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
+        "name": "Bonk / SOL",
+        "dex": "orca",
+        "reserveUsd": 79569.4973,
+        "volume24hUsd": 422.7342027044,
+        "createdAt": "2023-07-05T14:39:01Z",
+        "priceChangeH24": -0.46
+      },
+      {
+        "address": "G7mw1d83ismcQJKkzt62Ug4noXCjVhu3eV7U5EMgge6Z",
+        "name": "Bonk / USDC",
+        "dex": "raydium",
+        "reserveUsd": 19150.2071,
+        "volume24hUsd": 1146.1510248815,
+        "createdAt": "2023-01-05T08:16:55Z",
+        "priceChangeH24": -1.05
+      },
+      {
+        "address": "8QaXeHBrShJTdtN1rWCccBxpSVvKksQ2PCu5nufb2zbk",
+        "name": "Bonk / USDC",
+        "dex": "orca",
+        "reserveUsd": 30062.7463,
+        "volume24hUsd": 710.2816454599,
+        "createdAt": "2023-07-05T14:33:05Z",
+        "priceChangeH24": -0.82
+      },
+      {
+        "address": "DGAADhU2WhGwBr75SJyp4wnXmNYBp7e12qKE6QA8PXnc",
+        "name": "相信 / Bonk",
+        "dex": "letsbonk-fun",
+        "reserveUsd": 2484.9643,
+        "volume24hUsd": 6170.4159587406,
+        "createdAt": "2026-12-08T07:40:31Z",
+        "priceChangeH24": -0.48
+      },
+      {
+        "address": "Fk26gBrd1RvtYMmcRiYaXt4P7aYejzGFohGBxb5Stufy",
+        "name": "BELIEVE / Bonk",
+        "dex": "letsbonk-fun",
+        "reserveUsd": 2120.0507,
+        "volume24hUsd": 7014.9443567347,
+        "createdAt": "2026-12-07T17:01:40Z",
+        "priceChangeH24": 0.41
+      },
+      {
+        "address": "6oFWm7KPLfxnwMb3z5xwBoXNSPP3JJyirAPqPSiVcnsp",
+        "name": "Bonk / SOL",
+        "dex": "meteora",
+        "reserveUsd": 3856.4059,
+        "volume24hUsd": 2899.9995316314,
+        "createdAt": "2024-05-10T09:34:00Z",
+        "priceChangeH24": -0.83
+      },
+      {
+        "address": "DXcHnSiSUkcM1wyUv4PgohHBc8xtUHhqEu3fwYrU7ri9",
+        "name": "Porsche / Bonk",
+        "dex": "letsbonk-fun",
+        "reserveUsd": 1991.2087,
+        "volume24hUsd": 3536.9158077077,
+        "createdAt": "2026-12-08T17:00:08Z",
+        "priceChangeH24": 0.59
+      },
+      {
+        "address": "278P6iwdEeX5tUFMGxmi2tii3EAho4iHzfiroKLKCQKj",
+        "name": "Bonk / SOL",
+        "dex": "meteora",
+        "reserveUsd": 12521.7204,
+        "volume24hUsd": 500.2744810835,
+        "createdAt": "2024-03-20T03:23:17Z",
+        "priceChangeH24": -0.42
+      },
+      {
+        "address": "2Sra9Xw28W25LecbFhHzV4nP2BoWx7G1mqyMJPnJHFF5",
+        "name": "BOP / Bonk",
+        "dex": "raydium",
+        "reserveUsd": 11444.0004,
+        "volume24hUsd": 457.0444585521,
+        "createdAt": "2026-09-22T05:28:12Z",
+        "priceChangeH24": -2.59
+      },
+      {
+        "address": "HVNwzt7Pxfu76KHCMQPTLuTCLTm6WnQ1esLv4eizseSv",
+        "name": "Bonk / SOL",
+        "dex": "raydium",
+        "reserveUsd": 10898.2839,
+        "volume24hUsd": 455.4808260851,
+        "createdAt": "2023-01-05T08:27:43Z",
+        "priceChangeH24": -0.45
+      },
+      {
+        "address": "2PFjDQu21irkA9jhLKJ1LL7uxNXF3Kr2KRDFeN9BR3CD",
+        "name": "KNOT / Bonk",
+        "dex": "letsbonk-fun",
+        "reserveUsd": 1779.0253,
+        "volume24hUsd": 2532.1843437362,
+        "createdAt": "2026-12-08T17:26:57Z",
+        "priceChangeH24": -0.13
+      },
+      {
+        "address": "taAcEZfZpeB7pLwfFh4GojLUaWCXsVXxMReLmgxSUpN",
+        "name": "BONKer / Bonk",
+        "dex": "letsbonk-fun",
+        "reserveUsd": 2135.1995,
+        "volume24hUsd": 1880.7775784992,
+        "createdAt": "2026-12-08T12:12:19Z",
+        "priceChangeH24": -0.09
+      },
+      {
+        "address": "2tEQUtCMULw7bpPHEsUkbZbL8HYYXVUrbqwWsgagqkRe",
+        "name": "BONKer / Bonk",
+        "dex": "letsbonk-fun",
+        "reserveUsd": 2313.6313,
+        "volume24hUsd": 1640.3781183233,
+        "createdAt": "2026-12-08T12:11:36Z",
+        "priceChangeH24": 0
+      },
+      {
+        "address": "CSDgj6yHJAouWr3diA2bLwUMzxZp1xyYL18WqDdGunHU",
+        "name": "Bonk / FSG",
+        "dex": "raydium",
+        "reserveUsd": 2730.2538,
+        "volume24hUsd": 1371.2063093188,
+        "createdAt": "2026-12-07T16:10:28Z",
+        "priceChangeH24": -0.6
+      }
+    ],
+    "poolsSource": {
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+      "at": "2026-12-08T17:44:19.490Z"
+    },
+    "poolsError": null,
+    "holders": {
+      "lastUpdatedAt": "2026-12-08T17:33:47.995Z",
+      "top": [
+        {
+          "rank": 1,
+          "address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+          "label": null,
+          "percentage": 10.3951,
+          "valueUsd": 17525644.51
+        },
+        {
+          "rank": 2,
+          "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+          "label": "Wallet 3",
+          "percentage": 9.4858,
+          "valueUsd": 15992576.74
+        },
+        {
+          "rank": 3,
+          "address": "5LnceirzvTMr1Knv2gnw71iM96q35PEGeRZ7iRiXYzA7",
+          "label": null,
+          "percentage": 6.0996,
+          "valueUsd": 10283613.01
+        },
+        {
+          "rank": 4,
+          "address": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+          "label": null,
+          "percentage": 3.0554,
+          "valueUsd": 5151246.29
+        },
+        {
+          "rank": 5,
+          "address": "8Mm46CsqxiyAputDUp2cXHg41HE3BfynTeMBDwzrMZQH",
+          "label": null,
+          "percentage": 2.9535,
+          "valueUsd": 4979496.66
+        },
+        {
+          "rank": 6,
+          "address": "DDrxSAP14UxBJ9Xz2EaqM9WSTuavX6SuBNtsDpiVhGr6",
+          "label": null,
+          "percentage": 2.5062,
+          "valueUsd": 4225373.36
+        },
+        {
+          "rank": 7,
+          "address": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+          "label": null,
+          "percentage": 2.0249,
+          "valueUsd": 3413809.43
+        },
+        {
+          "rank": 8,
+          "address": "2Ejnns2Fd5gsZdFJbnkZmQEwbrgoiMc2ikKcS2z2Ps3e",
+          "label": null,
+          "percentage": 1.7768,
+          "valueUsd": 2995521.26
+        },
+        {
+          "rank": 9,
+          "address": "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
+          "label": null,
+          "percentage": 1.5003,
+          "valueUsd": 2529463.91
+        },
+        {
+          "rank": 10,
+          "address": "1tjoQzWg21ceMAhyLVs4s2Zc1Pm27mLTcJ9EfEFu7km",
+          "label": null,
+          "percentage": 1.2432,
+          "valueUsd": 2095932.64
+        }
+      ],
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders",
+        "at": "2026-12-08T17:44:19.560Z"
+      }
+    },
+    "security": {
+      "mintAuthority": "no",
+      "freezeAuthority": "no",
+      "isHoneypot": "unknown",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "at": "2026-12-08T17:44:19.476Z"
+      }
+    },
+    "newPoolSignals": [
+      {
+        "name": "PAPERCUT / SOL",
+        "createdAt": "2026-12-08T17:44:01Z",
+        "reserveUsd": 2775.0236
+      },
+      {
+        "name": "ECCHI / SOL",
+        "createdAt": "2026-12-08T17:43:57Z",
+        "reserveUsd": 12.0100819020539
+      },
+      {
+        "name": "SPOT / PUMP",
+        "createdAt": "2026-12-08T17:43:57Z",
+        "reserveUsd": 2861.2894
+      },
+      {
+        "name": "ERIC / SOL",
+        "createdAt": "2026-12-08T17:43:56Z",
+        "reserveUsd": 1403.03783848487
+      },
+      {
+        "name": "HALO / SOL",
+        "createdAt": "2026-12-08T17:43:55Z",
+        "reserveUsd": 2611.6430151989
+      },
+      {
+        "name": "TESLA XMAS / SOL",
+        "createdAt": "2026-12-08T17:43:55Z",
+        "reserveUsd": 1362.07937812199
+      },
+      {
+        "name": "HASHCAT / WBTC",
+        "createdAt": "2026-12-08T17:43:54Z",
+        "reserveUsd": 2448.68392261592
+      },
+      {
+        "name": "HASHCAT / WBTC",
+        "createdAt": "2026-12-08T17:43:53Z",
+        "reserveUsd": 2495.99681420351
+      },
+      {
+        "name": "401k / SOL",
+        "createdAt": "2026-12-08T17:43:53Z",
+        "reserveUsd": 9565.761
+      },
+      {
+        "name": "zorbi / SOL",
+        "createdAt": "2026-12-08T17:43:49Z",
+        "reserveUsd": 583.5722
+      },
+      {
+        "name": "GLOOB / SOL",
+        "createdAt": "2026-12-08T17:43:47Z",
+        "reserveUsd": 893.754926686295
+      },
+      {
+        "name": "OTTER / SOL",
+        "createdAt": "2026-12-08T17:43:45Z",
+        "reserveUsd": 154.8134
+      },
+      {
+        "name": "Saskia / SOL",
+        "createdAt": "2026-12-08T17:43:43Z",
+        "reserveUsd": 1309.5765
+      },
+      {
+        "name": "HARDCORE / SPCX",
+        "createdAt": "2026-12-08T17:43:42Z",
+        "reserveUsd": 2469.00139504884
+      },
+      {
+        "name": "Hardcore / SPCX",
+        "createdAt": "2026-12-08T17:43:37Z",
+        "reserveUsd": 2907.5139
+      },
+      {
+        "name": "HARDCORE / SPCX",
+        "createdAt": "2026-12-08T17:43:36Z",
+        "reserveUsd": 2582.2099
+      },
+      {
+        "name": "SPEED / SOL",
+        "createdAt": "2026-12-08T17:43:35Z",
+        "reserveUsd": 154.1329
+      },
+      {
+        "name": "GTA 6 / SOL",
+        "createdAt": "2026-12-08T17:43:35Z",
+        "reserveUsd": 2159.3792
+      },
+      {
+        "name": "QLOCKS / SOL",
+        "createdAt": "2026-12-08T17:43:31Z",
+        "reserveUsd": 1413.2185
+      },
+      {
+        "name": "401k / SOL",
+        "createdAt": "2026-12-08T17:43:30Z",
+        "reserveUsd": 5.97690178617466e-8
+      }
+    ],
+    "newPoolsSource": {
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/new_pools",
+      "at": "2026-12-08T17:44:19.456Z"
+    },
+    "newPoolsError": null,
+    "fetchedAt": "2026-12-08T17:44:15.607Z",
+    "entitlement": {
+      "plan": "Other",
+      "rateLimitPerMinute": 500,
+      "monthlyCallCredit": 500000,
+      "currentMonthlyCalls": 46,
+      "remainingMonthlyCalls": 499954,
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/key",
+        "at": "2026-12-08T17:44:15.606Z"
+      }
+    }
+  },
+  "analysis": {
+    "checks": [
+      {
+        "name": "liquidity",
+        "verdict": "ok",
+        "findings": [
+          {
+            "text": "Total liquidity across 20 pools: $717350.36 (summed from per-pool reserves; the token endpoint's own total_reserve_in_usd figure is inconsistent with this and is not used).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+              "at": "2026-12-08T17:44:19.490Z"
+            }
+          },
+          {
+            "text": "Largest pool Bonk / USDC (meteora) holds 26.4% of liquidity; 12 pool(s) above $10k reserve.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+              "at": "2026-12-08T17:44:19.490Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "holder_concentration",
+        "verdict": "caution",
+        "findings": [
+          {
+            "text": "Top wallet holds 10.40% of supply; top 10 wallets hold 41.04%.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders",
+              "at": "2026-12-08T17:44:19.560Z"
+            }
+          },
+          {
+            "text": "Token-info distribution cross-check: top_10 = 41.0408%, holder count 1015258.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+              "at": "2026-12-08T17:44:19.476Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "new_pool_anomalies",
+        "verdict": "ok",
+        "findings": [
+          {
+            "text": "Newest pool for this token (KNOT / Bonk) is 0.0 days old; 7 of 20 pools are younger than 7 days, accounting for 4.4% of the token's 24h pool volume.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+              "at": "2026-12-08T17:44:19.490Z"
+            }
+          },
+          {
+            "text": "Network context: Solana new-pool feed currently lists 20 fresh pools (screening baseline, not token-specific).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/new_pools",
+              "at": "2026-12-08T17:44:19.456Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "security_flags",
+        "verdict": "ok",
+        "findings": [
+          {
+            "text": "Mint authority: no; freeze authority: no; honeypot flag: unknown.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+              "at": "2026-12-08T17:44:19.476Z"
+            }
+          },
+          {
+            "text": "GeckoTerminal score: 56.6 / 100 (verified: true).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+              "at": "2026-12-08T17:44:19.476Z"
+            }
+          },
+          {
+            "text": "Developer holding: 0% of supply.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+              "at": "2026-12-08T17:44:19.476Z"
+            }
+          }
+        ]
+      }
+    ],
+    "overall": "caution"
+  },
+  "narrative": {
+    "text": "TokenScope rates Bonk (Bonk) **MODERATE RISK** based on live CoinGecko on-chain data.\n\nOn liquidity (OK): Total liquidity across 20 pools: $717350.36 (summed from per-pool reserves; the token endpoint's own total_reserve_in_usd figure is inconsistent with this and is not used).\n\nOn holder concentration (CAUTION): Top wallet holds 10.40% of supply; top 10 wallets hold 41.04%.\n\nOn new pool anomalies (OK): Newest pool for this token (KNOT / Bonk) is 0.0 days old; 7 of 20 pools are younger than 7 days, accounting for 4.4% of the token's 24h pool volume.\n\nOn security flags (OK): Mint authority: no; freeze authority: no; honeypot flag: unknown.\n\nBottom line: no deal-breaker was found, but 1 check(s) need attention (holder concentration). Size any position accordingly and re-check liquidity and holder concentration before trading.",
+    "engine": "template"
+  }
+}

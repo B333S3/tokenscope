@@ -1,0 +1,126 @@
+{
+  "data": {
+    "input": "ZZZNOTACOIN999",
+    "fetchedAt": "2026-12-08T17:44:09.005Z",
+    "degraded": "No CoinGecko coin found for \"ZZZNOTACOIN999\".",
+    "identity": {
+      "mint": "unresolved",
+      "symbol": null,
+      "name": null,
+      "coingeckoId": null,
+      "resolvedVia": "FAILED — No CoinGecko coin found for \"ZZZNOTACOIN999\"."
+    },
+    "market": {
+      "error": "No CoinGecko coin found for \"ZZZNOTACOIN999\".",
+      "source": {
+        "url": "unavailable",
+        "at": "2026-12-08T17:44:09.005Z"
+      }
+    },
+    "info": {
+      "error": "No CoinGecko coin found for \"ZZZNOTACOIN999\".",
+      "source": {
+        "url": "unavailable",
+        "at": "2026-12-08T17:44:09.005Z"
+      }
+    },
+    "pools": [],
+    "poolsSource": {
+      "url": "unavailable",
+      "at": "2026-12-08T17:44:09.005Z"
+    },
+    "poolsError": "No CoinGecko coin found for \"ZZZNOTACOIN999\".",
+    "holders": {
+      "error": "No CoinGecko coin found for \"ZZZNOTACOIN999\".",
+      "source": {
+        "url": "unavailable",
+        "at": "2026-12-08T17:44:09.005Z"
+      }
+    },
+    "security": {
+      "error": "No CoinGecko coin found for \"ZZZNOTACOIN999\".",
+      "source": {
+        "url": "unavailable",
+        "at": "2026-12-08T17:44:09.005Z"
+      }
+    },
+    "newPoolSignals": [],
+    "newPoolsSource": {
+      "url": "unavailable",
+      "at": "2026-12-08T17:44:09.005Z"
+    },
+    "newPoolsError": "No CoinGecko coin found for \"ZZZNOTACOIN999\".",
+    "entitlement": {
+      "plan": "Other",
+      "rateLimitPerMinute": 500,
+      "monthlyCallCredit": 500000,
+      "currentMonthlyCalls": 44,
+      "remainingMonthlyCalls": 499956,
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/key",
+        "at": "2026-12-08T17:44:08.536Z"
+      }
+    }
+  },
+  "analysis": {
+    "checks": [
+      {
+        "name": "liquidity",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "No pools returned (No CoinGecko coin found for \"ZZZNOTACOIN999\".).",
+            "src": {
+              "url": "unavailable",
+              "at": "2026-12-08T17:44:09.005Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "holder_concentration",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "Top-holder data unavailable (No CoinGecko coin found for \"ZZZNOTACOIN999\".).",
+            "src": {
+              "url": "unavailable",
+              "at": "2026-12-08T17:44:09.005Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "new_pool_anomalies",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "No pool data to assess pool age / churn.",
+            "src": {
+              "url": "unavailable",
+              "at": "2026-12-08T17:44:09.005Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "security_flags",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "Security info unavailable (No CoinGecko coin found for \"ZZZNOTACOIN999\".).",
+            "src": {
+              "url": "unavailable",
+              "at": "2026-12-08T17:44:09.005Z"
+            }
+          }
+        ]
+      }
+    ],
+    "overall": "unknown"
+  },
+  "narrative": {
+    "text": "TokenScope rates this token (?) **UNKNOWN — insufficient data** based on live CoinGecko on-chain data.\n\nOn liquidity (UNKNOWN): No pools returned (No CoinGecko coin found for \"ZZZNOTACOIN999\".).\n\nOn holder concentration (UNKNOWN): Top-holder data unavailable (No CoinGecko coin found for \"ZZZNOTACOIN999\".).\n\nOn new pool anomalies (UNKNOWN): No pool data to assess pool age / churn.\n\nOn security flags (UNKNOWN): Security info unavailable (No CoinGecko coin found for \"ZZZNOTACOIN999\".).\n\nBottom line: too much data was unavailable to reach a verdict. An UNKNOWN rating is itself a risk signal for a long-tail token — do not treat missing data as a pass.",
+    "engine": "template"
+  }
+}

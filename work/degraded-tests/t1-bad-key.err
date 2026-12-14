@@ -1,0 +1,5 @@
+[entitlement] probe failed (CoinGecko 401 on /key: {"status":{"error_code":10002,"error_message":"API Key Missing"}}); continuing in degraded mode.
+[narrate] engine=template
+[out] bundle → work/bundle-token-2026-12-08T17-44-04-308Z.json
+[out] memo   → work/memo-token-2026-12-08T17-44-04-308Z.md
+exit=0

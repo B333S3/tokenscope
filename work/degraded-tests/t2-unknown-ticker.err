@@ -1,0 +1,6 @@
+[entitlement] plan=Other rpm=500 monthly credit=500000 used=44 remaining=499956
+[fetch] hard failure (No CoinGecko coin found for "ZZZNOTACOIN999".); emitting degraded memo.
+[narrate] engine=template
+[out] bundle → work/bundle-token-2026-12-08T17-44-09-005Z.json
+[out] memo   → work/memo-token-2026-12-08T17-44-09-005Z.md
+exit=0

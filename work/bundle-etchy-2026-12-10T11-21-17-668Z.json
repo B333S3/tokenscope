@@ -1,0 +1,363 @@
+{
+  "data": {
+    "input": "S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa",
+    "identity": {
+      "mint": "S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa",
+      "symbol": "ETCHY",
+      "name": "Etchy",
+      "coingeckoId": null,
+      "resolvedVia": "mint address input"
+    },
+    "market": {
+      "priceUsd": 0.03097886621,
+      "marketCapUsd": null,
+      "fdvUsd": 123914444.08228,
+      "volume24hUsd": 0,
+      "totalReserveRaw": "0.000000000069677492374702533",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa",
+        "at": "2026-12-10T11:21:20.287Z"
+      }
+    },
+    "info": {
+      "gtScore": 40.25974025974026,
+      "gtScoreDetails": {
+        "pool": 42.857,
+        "transaction": 0,
+        "creation": 0,
+        "info": 60,
+        "holders": 50
+      },
+      "gtVerified": false,
+      "holderCount": 9,
+      "distribution": {
+        "top_10": "99.9999",
+        "11_20": null,
+        "21_40": null,
+        "rest": "0.0001"
+      },
+      "holdersUpdatedAt": "2026-12-10T08:49:17Z",
+      "developerHoldingPct": 0,
+      "websites": [
+        "https://etchy.fun"
+      ],
+      "twitterHandle": "EtchydotFun",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/info",
+        "at": "2026-12-10T11:21:21.246Z"
+      }
+    },
+    "pools": [
+      {
+        "address": "CDi2wz1hjQceLkcxYRcCk6ohbbBSconTPxmpMsYonvCv",
+        "name": "ETCHY / SOL",
+        "dex": "pumpswap",
+        "reserveUsd": 0.0497,
+        "volume24hUsd": 0,
+        "createdAt": "2026-12-08T17:40:32Z",
+        "priceChangeH24": 0
+      }
+    ],
+    "poolsSource": {
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/pools",
+      "at": "2026-12-10T11:21:20.937Z"
+    },
+    "poolsError": null,
+    "holders": {
+      "lastUpdatedAt": "2026-12-10T08:49:17.321Z",
+      "top": [
+        {
+          "rank": 1,
+          "address": "5YxQFdt3Tr9zJLvkFccqXVUwhdTWJQc1fFg2YPbxvxeD",
+          "label": null,
+          "percentage": 49.9996,
+          "valueUsd": 61956750.07
+        },
+        {
+          "rank": 2,
+          "address": "2aSWZ3QXsNLVVBr1UB1HxSw7sqMRR2pv2qa5ohsTi5Gp",
+          "label": null,
+          "percentage": 49.9996,
+          "valueUsd": 61956738.49
+        },
+        {
+          "rank": 3,
+          "address": "27HFmP7ccLadGswvQfvea4o3juLw75cPF4V6jWpHM3MX",
+          "label": null,
+          "percentage": 0.0002,
+          "valueUsd": 283.18
+        },
+        {
+          "rank": 4,
+          "address": "3wySUKHiD15kUD7sunNe1FQpogv2FK7Tw7TzSJyC9Ft8",
+          "label": null,
+          "percentage": 0.0002,
+          "valueUsd": 283.18
+        },
+        {
+          "rank": 5,
+          "address": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+          "label": null,
+          "percentage": 0.0002,
+          "valueUsd": 235.99
+        },
+        {
+          "rank": 6,
+          "address": "Fs9RN3wAsuJKPbTmtX5eek1bhW5krNH8RkQxkFAtgNfR",
+          "label": null,
+          "percentage": 0.0001,
+          "valueUsd": 141.59
+        },
+        {
+          "rank": 7,
+          "address": "Fso3Ggq2Um1pQT6Uzq8wDicgRh62vANYZUT8uqJd2fXh",
+          "label": null,
+          "percentage": 0,
+          "valueUsd": 11.31
+        },
+        {
+          "rank": 8,
+          "address": "3Mqk6qHEj7r3TFNFYjCP85a5venbp2mefYQTSKVVchBC",
+          "label": null,
+          "percentage": 0,
+          "valueUsd": 0.28
+        },
+        {
+          "rank": 9,
+          "address": "CDi2wz1hjQceLkcxYRcCk6ohbbBSconTPxmpMsYonvCv",
+          "label": "LP",
+          "percentage": 0,
+          "valueUsd": 0
+        }
+      ],
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/top_holders",
+        "at": "2026-12-10T11:21:20.828Z"
+      }
+    },
+    "security": {
+      "mintAuthority": "no",
+      "freezeAuthority": "no",
+      "isHoneypot": "unknown",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/info",
+        "at": "2026-12-10T11:21:21.246Z"
+      }
+    },
+    "newPoolSignals": [
+      {
+        "name": "DERP / SOL",
+        "createdAt": "2026-12-10T11:19:08Z",
+        "reserveUsd": 1086.6505
+      },
+      {
+        "name": "MoonaLisa / SOL",
+        "createdAt": "2026-12-10T11:18:54Z",
+        "reserveUsd": 466.2078
+      },
+      {
+        "name": "MOONCOIN / SOL",
+        "createdAt": "2026-12-10T11:18:53Z",
+        "reserveUsd": 156.5684
+      },
+      {
+        "name": "JtgFlix / SOL",
+        "createdAt": "2026-12-10T11:18:51Z",
+        "reserveUsd": 4105.0309
+      },
+      {
+        "name": "UPONLY / SOL",
+        "createdAt": "2026-12-10T11:18:49Z",
+        "reserveUsd": 708.8708
+      },
+      {
+        "name": "DERP / SOL",
+        "createdAt": "2026-12-10T11:18:47Z",
+        "reserveUsd": 1565.1799
+      },
+      {
+        "name": "MoonaLisa / SOL",
+        "createdAt": "2026-12-10T11:18:35Z",
+        "reserveUsd": 1343.4467
+      },
+      {
+        "name": "DOOROC / SOL",
+        "createdAt": "2026-12-10T11:18:33Z",
+        "reserveUsd": 1906.1017
+      },
+      {
+        "name": "ONLYUP / SOL",
+        "createdAt": "2026-12-10T11:18:33Z",
+        "reserveUsd": 1252.1451
+      },
+      {
+        "name": "vrl / SOL",
+        "createdAt": "2026-12-10T11:18:32Z",
+        "reserveUsd": 1974.3672
+      },
+      {
+        "name": "SANYUE / SOL",
+        "createdAt": "2026-12-10T11:18:24Z",
+        "reserveUsd": 1602.8942
+      },
+      {
+        "name": "GOOPER / SOL",
+        "createdAt": "2026-12-10T11:18:23Z",
+        "reserveUsd": 2103.5677
+      },
+      {
+        "name": "DERP / SOL",
+        "createdAt": "2026-12-10T11:18:20Z",
+        "reserveUsd": 867.9951
+      },
+      {
+        "name": "HB ERIC / SOL",
+        "createdAt": "2026-12-10T11:18:20Z",
+        "reserveUsd": 1338.0580752245
+      },
+      {
+        "name": "Milton / SOL",
+        "createdAt": "2026-12-10T11:18:19Z",
+        "reserveUsd": 1683.194
+      },
+      {
+        "name": "pruple / SOL",
+        "createdAt": "2026-12-10T11:18:18Z",
+        "reserveUsd": 71.0467
+      },
+      {
+        "name": "MOONCOIN / SOL",
+        "createdAt": "2026-12-10T11:18:16Z",
+        "reserveUsd": 1789.5781
+      },
+      {
+        "name": "QWALLET / SOL",
+        "createdAt": "2026-12-10T11:18:16Z",
+        "reserveUsd": 366.13
+      },
+      {
+        "name": "VORSISTOS / SOL",
+        "createdAt": "2026-12-10T11:18:15Z",
+        "reserveUsd": 1352.1326
+      },
+      {
+        "name": "LOLCOIN / WBTC",
+        "createdAt": "2026-12-10T11:18:13Z",
+        "reserveUsd": 1918.5231
+      }
+    ],
+    "newPoolsSource": {
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/new_pools",
+      "at": "2026-12-10T11:21:20.950Z"
+    },
+    "newPoolsError": null,
+    "fetchedAt": "2026-12-10T11:21:17.668Z",
+    "entitlement": {
+      "plan": "Other",
+      "rateLimitPerMinute": 500,
+      "monthlyCallCredit": 500000,
+      "currentMonthlyCalls": 62,
+      "remainingMonthlyCalls": 499938,
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/key",
+        "at": "2026-12-10T11:21:17.666Z"
+      }
+    }
+  },
+  "analysis": {
+    "checks": [
+      {
+        "name": "liquidity",
+        "verdict": "high_risk",
+        "findings": [
+          {
+            "text": "Total liquidity across 1 pools: $0.05 (summed from per-pool reserves; the token endpoint's own total_reserve_in_usd figure is inconsistent with this and is not used).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/pools",
+              "at": "2026-12-10T11:21:20.937Z"
+            }
+          },
+          {
+            "text": "Largest pool ETCHY / SOL (pumpswap) holds 100.0% of liquidity; 0 pool(s) above $10k reserve.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/pools",
+              "at": "2026-12-10T11:21:20.937Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "holder_concentration",
+        "verdict": "high_risk",
+        "findings": [
+          {
+            "text": "Top wallet holds 50.00% of supply; top 9 wallets hold 100.00%.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/top_holders",
+              "at": "2026-12-10T11:21:20.828Z"
+            }
+          },
+          {
+            "text": "Token-info distribution cross-check: top_10 = 99.9999%, holder count 9.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/info",
+              "at": "2026-12-10T11:21:21.246Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "new_pool_anomalies",
+        "verdict": "ok",
+        "findings": [
+          {
+            "text": "Newest pool for this token (ETCHY / SOL) is 1.7 days old; 1 of 1 pools are younger than 7 days, accounting for 0.0% of the token's 24h pool volume.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/pools",
+              "at": "2026-12-10T11:21:20.937Z"
+            }
+          },
+          {
+            "text": "Network context: Solana new-pool feed currently lists 20 fresh pools (screening baseline, not token-specific).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/new_pools",
+              "at": "2026-12-10T11:21:20.950Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "security_flags",
+        "verdict": "ok",
+        "findings": [
+          {
+            "text": "Mint authority: no; freeze authority: no; honeypot flag: unknown.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/info",
+              "at": "2026-12-10T11:21:21.246Z"
+            }
+          },
+          {
+            "text": "GeckoTerminal score: 40.3 / 100 (verified: false).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/info",
+              "at": "2026-12-10T11:21:21.246Z"
+            }
+          },
+          {
+            "text": "Developer holding: 0% of supply.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/info",
+              "at": "2026-12-10T11:21:21.246Z"
+            }
+          }
+        ]
+      }
+    ],
+    "overall": "high_risk"
+  },
+  "narrative": {
+    "text": "TokenScope rates Etchy (ETCHY) **HIGH RISK** based on live CoinGecko on-chain data.\n\nOn liquidity (HIGH RISK): Total liquidity across 1 pools: $0.05 (summed from per-pool reserves; the token endpoint's own total_reserve_in_usd figure is inconsistent with this and is not used).\n\nOn holder concentration (HIGH RISK): Top wallet holds 50.00% of supply; top 9 wallets hold 100.00%.\n\nOn new pool anomalies (OK): Newest pool for this token (ETCHY / SOL) is 1.7 days old; 1 of 1 pools are younger than 7 days, accounting for 0.0% of the token's 24h pool volume.\n\nOn security flags (OK): Mint authority: no; freeze authority: no; honeypot flag: unknown.\n\nBottom line: at least one check is at HIGH RISK (liquidity, holder concentration). Treat this token as unsafe until those specific issues are resolved; the findings above cite the exact figures behind each flag.",
+    "engine": "template"
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "data": {
+    "input": "S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa",
+    "identity": {
+      "mint": "S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa",
+      "symbol": "ETCHY",
+      "name": "Etchy",
+      "coingeckoId": null,
+      "resolvedVia": "mint address input"
+    },
+    "market": {
+      "priceUsd": 4.380163872e-7,
+      "marketCapUsd": null,
+      "fdvUsd": 43801.6387240623,
+      "volume24hUsd": 173678.449761727,
+      "totalReserveRaw": "37985.9642393354130970376991808",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa",
+        "at": "2026-12-08T17:43:31.705Z"
+      }
+    },
+    "info": {
+      "gtScore": 28.467532467532468,
+      "gtScoreDetails": {
+        "pool": 51.429,
+        "transaction": 0,
+        "creation": 0,
+        "info": 60,
+        "holders": 31.25
+      },
+      "gtVerified": false,
+      "holderCount": null,
+      "distribution": null,
+      "holdersUpdatedAt": "2026-12-08T17:41:09Z",
+      "developerHoldingPct": 0,
+      "websites": [
+        "https://etchy.fun"
+      ],
+      "twitterHandle": "EtchydotFun",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/info",
+        "at": "2026-12-08T17:43:32.119Z"
+      }
+    },
+    "pools": [
+      {
+        "address": "CDi2wz1hjQceLkcxYRcCk6ohbbBSconTPxmpMsYonvCv",
+        "name": "ETCHY / SOL",
+        "dex": "pumpswap",
+        "reserveUsd": 76133.9097,
+        "volume24hUsd": 173678.449761727,
+        "createdAt": "2026-12-08T17:40:32Z",
+        "priceChangeH24": 27.35
+      }
+    ],
+    "poolsSource": {
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/pools",
+      "at": "2026-12-08T17:43:32.116Z"
+    },
+    "poolsError": null,
+    "holders": {
+      "lastUpdatedAt": "2026-12-08T17:41:09.648Z",
+      "top": [],
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/top_holders",
+        "at": "2026-12-08T17:43:31.988Z"
+      }
+    },
+    "security": {
+      "mintAuthority": "no",
+      "freezeAuthority": "no",
+      "isHoneypot": "unknown",
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/info",
+        "at": "2026-12-08T17:43:32.119Z"
+      }
+    },
+    "newPoolSignals": [
+      {
+        "name": "BP / SOL",
+        "createdAt": "2026-12-08T17:43:19Z",
+        "reserveUsd": 1787.72148972028
+      },
+      {
+        "name": "42069K / SOL",
+        "createdAt": "2026-12-08T17:43:17Z",
+        "reserveUsd": 12680.9675788383
+      },
+      {
+        "name": "Saskia / SOL",
+        "createdAt": "2026-12-08T17:43:17Z",
+        "reserveUsd": 1800.97220721112
+      },
+      {
+        "name": "test / SOL",
+        "createdAt": "2026-12-08T17:43:13Z",
+        "reserveUsd": 1325.18939926367
+      },
+      {
+        "name": "42069K / SOL",
+        "createdAt": "2026-12-08T17:43:04Z",
+        "reserveUsd": 1.51263691453464
+      },
+      {
+        "name": "BTC / WBTC",
+        "createdAt": "2026-12-08T17:43:04Z",
+        "reserveUsd": 3224.4457
+      },
+      {
+        "name": "42069K / SOL",
+        "createdAt": "2026-12-08T17:43:04Z",
+        "reserveUsd": 0
+      },
+      {
+        "name": "FERSPE / SOL",
+        "createdAt": "2026-12-08T17:42:56Z",
+        "reserveUsd": 7366.6226
+      },
+      {
+        "name": "401k / SOL",
+        "createdAt": "2026-12-08T17:42:54Z",
+        "reserveUsd": 65104.6347
+      },
+      {
+        "name": "Saskia / SOL",
+        "createdAt": "2026-12-08T17:42:52Z",
+        "reserveUsd": 907.6037
+      },
+      {
+        "name": "EVIL / SOL",
+        "createdAt": "2026-12-08T17:42:51Z",
+        "reserveUsd": 715.1219
+      },
+      {
+        "name": "MBL / SOL",
+        "createdAt": "2026-12-08T17:42:50Z",
+        "reserveUsd": 1118.8175
+      },
+      {
+        "name": "Eric / SOL",
+        "createdAt": "2026-12-08T17:42:45Z",
+        "reserveUsd": 2970.9549
+      },
+      {
+        "name": "DOGB / SOL",
+        "createdAt": "2026-12-08T17:42:44Z",
+        "reserveUsd": 1330.0487
+      },
+      {
+        "name": "TENDIES / SOL",
+        "createdAt": "2026-12-08T17:42:43Z",
+        "reserveUsd": 1249.1516
+      },
+      {
+        "name": "PURMPS / SOL",
+        "createdAt": "2026-12-08T17:42:42Z",
+        "reserveUsd": 1324.97723092372
+      },
+      {
+        "name": "quant / SOL",
+        "createdAt": "2026-12-08T17:42:40Z",
+        "reserveUsd": 1383.8073
+      },
+      {
+        "name": "PURMPS / SOL",
+        "createdAt": "2026-12-08T17:42:40Z",
+        "reserveUsd": 1324.97852845481
+      },
+      {
+        "name": "401k / SOL",
+        "createdAt": "2026-12-08T17:42:39Z",
+        "reserveUsd": 1396.742
+      },
+      {
+        "name": "WORTHLESS / SOL",
+        "createdAt": "2026-12-08T17:42:38Z",
+        "reserveUsd": 389.8353
+      }
+    ],
+    "newPoolsSource": {
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/new_pools",
+      "at": "2026-12-08T17:43:32.172Z"
+    },
+    "newPoolsError": null,
+    "fetchedAt": "2026-12-08T17:43:29.361Z",
+    "entitlement": {
+      "plan": "Other",
+      "rateLimitPerMinute": 500,
+      "monthlyCallCredit": 500000,
+      "currentMonthlyCalls": 34,
+      "remainingMonthlyCalls": 499966,
+      "source": {
+        "url": "https://pro-api.coingecko.com/api/v3/key",
+        "at": "2026-12-08T17:43:29.360Z"
+      }
+    }
+  },
+  "analysis": {
+    "checks": [
+      {
+        "name": "liquidity",
+        "verdict": "caution",
+        "findings": [
+          {
+            "text": "Total liquidity across 1 pools: $76133.91 (summed from per-pool reserves; the token endpoint's own total_reserve_in_usd figure is inconsistent with this and is not used).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/pools",
+              "at": "2026-12-08T17:43:32.116Z"
+            }
+          },
+          {
+            "text": "Largest pool ETCHY / SOL (pumpswap) holds 100.0% of liquidity; 1 pool(s) above $10k reserve.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/pools",
+              "at": "2026-12-08T17:43:32.116Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "holder_concentration",
+        "verdict": "unknown",
+        "findings": [
+          {
+            "text": "Top-holder data unavailable (empty).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/top_holders",
+              "at": "2026-12-08T17:43:31.988Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "new_pool_anomalies",
+        "verdict": "high_risk",
+        "findings": [
+          {
+            "text": "Newest pool for this token (ETCHY / SOL) is 0.0 days old; 1 of 1 pools are younger than 7 days, accounting for 100.0% of the token's 24h pool volume.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/pools",
+              "at": "2026-12-08T17:43:32.116Z"
+            }
+          },
+          {
+            "text": "Network context: Solana new-pool feed currently lists 20 fresh pools (screening baseline, not token-specific).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/new_pools",
+              "at": "2026-12-08T17:43:32.172Z"
+            }
+          }
+        ]
+      },
+      {
+        "name": "security_flags",
+        "verdict": "caution",
+        "findings": [
+          {
+            "text": "Mint authority: no; freeze authority: no; honeypot flag: unknown.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/info",
+              "at": "2026-12-08T17:43:32.119Z"
+            }
+          },
+          {
+            "text": "GeckoTerminal score: 28.5 / 100 (verified: false).",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/info",
+              "at": "2026-12-08T17:43:32.119Z"
+            }
+          },
+          {
+            "text": "Developer holding: 0% of supply.",
+            "src": {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/S83UrjvLZrsdZnrmC3TzoRr4wHvZySnAV9Q8av3GCWa/info",
+              "at": "2026-12-08T17:43:32.119Z"
+            }
+          }
+        ]
+      }
+    ],
+    "overall": "high_risk"
+  },
+  "narrative": {
+    "text": "TokenScope rates Etchy (ETCHY) **HIGH RISK** based on live CoinGecko on-chain data.\n\nOn liquidity (CAUTION): Total liquidity across 1 pools: $76133.91 (summed from per-pool reserves; the token endpoint's own total_reserve_in_usd figure is inconsistent with this and is not used).\n\nOn holder concentration (UNKNOWN): Top-holder data unavailable (empty).\n\nOn new pool anomalies (HIGH RISK): Newest pool for this token (ETCHY / SOL) is 0.0 days old; 1 of 1 pools are younger than 7 days, accounting for 100.0% of the token's 24h pool volume.\n\nOn security flags (CAUTION): Mint authority: no; freeze authority: no; honeypot flag: unknown.\n\nBottom line: at least one check is at HIGH RISK (liquidity, new pool anomalies, security flags). Treat this token as unsafe until those specific issues are resolved; the findings above cite the exact figures behind each flag.",
+    "engine": "template"
+  }
+}

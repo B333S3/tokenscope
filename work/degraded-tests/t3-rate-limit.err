@@ -1,0 +1,5 @@
+[entitlement] probe failed (CoinGecko 429 on /key: rate limit exceeded (stub)); continuing in degraded mode.
+[narrate] engine=template
+[out] bundle → work/bundle-token-2026-12-08T17-44-10-145Z.json
+[out] memo   → work/memo-token-2026-12-08T17-44-10-145Z.md
+exit=0

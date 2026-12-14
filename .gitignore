@@ -1,0 +1,16 @@
+# Secrets — NEVER commit
+keys.env
+.env
+.env.*
+!.env.example
+!keys.example.env
+
+node_modules/
+out/
+cache/
+*.log
+__pycache__/
+*.pyc
+
+# Personal application draft — never publish
+api-form-draft.md

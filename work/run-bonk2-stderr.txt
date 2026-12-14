@@ -1,0 +1,4 @@
+[entitlement] plan=Other rpm=500 monthly credit=500000 used=46 remaining=499954
+[narrate] engine=template
+[out] bundle → work/bundle-bonk-2026-12-08T17-44-15-607Z.json
+[out] memo   → work/memo-bonk-2026-12-08T17-44-15-607Z.md
